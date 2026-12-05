@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="676" height="250" viewBox="0 0 676 250" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12">
-<title>Coding time per month: May 2026 2h 20m, June 2026 17h 57m, July 2026 129h 51m, August 2026 24h 54m, September 2026 3h 53m, October 2026 4h 43m, November 2026 10h 21m, December 2026 7m</title>
-<text x="16" y="32" fill="#f0f6fc" font-size="20" font-weight="600">194 hrs 6 mins</text>
+<title>Coding time per month: May 2026 2h 20m, June 2026 17h 57m, July 2026 129h 51m, August 2026 24h 54m, September 2026 3h 53m, October 2026 4h 43m, November 2026 10h 21m, December 2026 3h 30m</title>
+<text x="16" y="32" fill="#f0f6fc" font-size="20" font-weight="600">197 hrs 29 mins</text>
 <line x1="16" x2="660" y1="206" y2="206" stroke="#3d444d"/>
 <path d="M44.25,206 V206.00 Q44.25,203.60 46.65,203.60 H65.85 Q68.25,203.60 68.25,206.00 V206 Z" fill="#0c82bf"/>
 <text x="56.25" y="195.60" fill="#f0f6fc" font-weight="600" text-anchor="middle">2h 20m</text>
@@ -24,7 +24,8 @@
 <path d="M527.25,206 V199.32 Q527.25,195.32 531.25,195.32 H547.25 Q551.25,195.32 551.25,199.32 V206 Z" fill="#b36303"/>
 <text x="539.25" y="187.32" fill="#f0f6fc" font-weight="600" text-anchor="middle">10h 21m</text>
 <text x="539.25" y="224" fill="#9198a1" text-anchor="middle">Nov</text>
-<text x="619.75" y="197.88" fill="#f0f6fc" font-weight="600" text-anchor="middle">7m</text>
+<path d="M607.75,206 V206.00 Q607.75,202.38 611.37,202.38 H628.13 Q631.75,202.38 631.75,206.00 V206 Z" fill="#059eb1" fill-opacity="0.5"/>
+<text x="619.75" y="194.38" fill="#f0f6fc" font-weight="600" text-anchor="middle">3h 30m</text>
 <text x="619.75" y="224" fill="#9198a1" text-anchor="middle">Dec</text>
 <text x="619.75" y="239" fill="#9198a1" font-size="11" text-anchor="middle">so far</text>
 </svg>
