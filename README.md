@@ -2,7 +2,7 @@
 <!--START_SECTION:top-lang-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img alt="Top languages by coding time: SCSS 33.49%, Markdown 12.1%, TypeScript 11.47%, HTML 10.24%, YAML 4.69%, C# 3.72%, JavaScript 3.25%, Python 1.96%, Swift 1.12%, CSS 0.98%" src="assets/languages-light.svg">
+  <img alt="Top languages by coding time: SCSS 33.38%, Markdown 12.06%, TypeScript 11.43%, HTML 10.21%, YAML 4.72%, C# 3.7%, JavaScript 3.24%, Python 1.95%, Swift 1.12%, CSS 0.98%" src="assets/languages-light.svg">
 </picture>
 <!--END_SECTION:top-lang-->
 
