@@ -24,8 +24,8 @@
 <path d="M527.25,206 V199.32 Q527.25,195.32 531.25,195.32 H547.25 Q551.25,195.32 551.25,199.32 V206 Z" fill="#b36303"/>
 <text x="539.25" y="187.32" fill="#1f2328" font-weight="600" text-anchor="middle">10h 21m</text>
 <text x="539.25" y="224" fill="#59636e" text-anchor="middle">Nov</text>
-<path d="M607.75,206 V206.00 Q607.75,202.05 611.70,202.05 H627.80 Q631.75,202.05 631.75,206.00 V206 Z" fill="#059eb1" fill-opacity="0.5"/>
-<text x="619.75" y="194.05" fill="#1f2328" font-weight="600" text-anchor="middle">3h 50m</text>
+<path d="M607.75,206 V206.00 Q607.75,202.04 611.71,202.04 H627.79 Q631.75,202.04 631.75,206.00 V206 Z" fill="#059eb1" fill-opacity="0.5"/>
+<text x="619.75" y="194.04" fill="#1f2328" font-weight="600" text-anchor="middle">3h 50m</text>
 <text x="619.75" y="224" fill="#59636e" text-anchor="middle">Dec</text>
 <text x="619.75" y="239" fill="#59636e" font-size="11" text-anchor="middle">so far</text>
 </svg>
